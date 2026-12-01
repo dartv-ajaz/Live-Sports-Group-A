@@ -294,26 +294,8 @@
         "status": "active"
     },
     {
-        "name": "COLORS BANGLA (1080P)",
-        "url": "http://103.16.24.4:8083/12.m3u8",
-        "category": "Indian Drama",
-        "status": "active"
-    },
-    {
         "name": "COLORS CINEPLEX (576P)",
         "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8",
-        "category": "Indian Drama",
-        "status": "active"
-    },
-    {
-        "name": "COLORS CINEPLEX BOLLYWOOD (576P)",
-        "url": "http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass",
-        "category": "Indian Drama",
-        "status": "active"
-    },
-    {
-        "name": "COLORS CINEPLEX SUPERHITS (576P)",
-        "url": "http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass",
         "category": "Indian Drama",
         "status": "active"
     },
@@ -338,12 +320,6 @@
     {
         "name": "COLORS MENA HD (720P)",
         "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8",
-        "category": "Indian Drama",
-        "status": "active"
-    },
-    {
-        "name": "COLORS RISHTEY (576P)",
-        "url": "http://163.61.226.31:9981/stream/channelid/297962113?profile=pass",
         "category": "Indian Drama",
         "status": "active"
     },
@@ -499,12 +475,6 @@
     },
     {
         "name": "GOLDMINES (576P)",
-        "url": "http://163.61.226.31:9981/stream/channelid/863672695?profile=pass",
-        "category": "Movies",
-        "status": "active"
-    },
-    {
-        "name": "GOLDMINES (576P)",
         "url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8",
         "category": "Movies",
         "status": "active"
@@ -547,12 +517,6 @@
     },
     {
         "name": "GOLDMINES BOLLYWOOD (576P)",
-        "url": "http://163.61.226.31:9981/stream/channelid/1436412639?profile=pass",
-        "category": "Movies",
-        "status": "active"
-    },
-    {
-        "name": "GOLDMINES BOLLYWOOD (576P)",
         "url": "https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8",
         "category": "Movies",
         "status": "active"
@@ -572,12 +536,6 @@
     {
         "name": "GOLDMINES BOLLYWOOD",
         "url": "https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/tracks-v2a1/mono.m3u8",
-        "category": "Movies",
-        "status": "active"
-    },
-    {
-        "name": "GOLDMINES MOVIES (576P)",
-        "url": "http://163.61.226.31:9981/stream/channelid/1393052638?profile=pass",
         "category": "Movies",
         "status": "active"
     },
@@ -650,12 +608,6 @@
     {
         "name": "MAHAA MAX (576P)",
         "url": "https://samitaorigin.tangotv.in/MAHAAMAX/SAMITAORIGIN/index.m3u8",
-        "category": "Movies",
-        "status": "active"
-    },
-    {
-        "name": "MANORANJAN MOVIES (576P)",
-        "url": "http://163.61.226.31:9981/stream/channelid/509213855?profile=pass",
         "category": "Movies",
         "status": "active"
     },
@@ -816,12 +768,6 @@
         "status": "active"
     },
     {
-        "name": "SONY SPORTS TEN 2 (1080P)",
-        "url": "http://103.16.24.4:8083/6.m3u8",
-        "category": "Sports",
-        "status": "active"
-    },
-    {
         "name": "SONY SPORTS TEN 3 HINDI (1080P)",
         "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
         "category": "Sports",
@@ -837,12 +783,6 @@
         "name": "STAR SPORTS KHEL (1080P)",
         "url": "http://103.175.73.12:8080/live/151/151_0.m3u8",
         "category": "Sports",
-        "status": "active"
-    },
-    {
-        "name": "STAR UTSAV MOVIES (576P)",
-        "url": "http://163.61.226.31:9981/stream/channelid/1225596390?profile=pass",
-        "category": "Movies",
         "status": "active"
     },
     {
