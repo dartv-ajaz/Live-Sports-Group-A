@@ -828,12 +828,6 @@
         "status": "active"
     },
     {
-        "name": "ZEE CINEMA APAC (720P)",
-        "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8",
-        "category": "Movies",
-        "status": "active"
-    },
-    {
         "name": "ZEE DELHI NCR HARYANA (720P)",
         "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8",
         "category": "Pakistani Drama",
