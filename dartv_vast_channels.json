@@ -162,12 +162,6 @@
         "status": "active"
     },
     {
-        "name": "B4U MUSIC (1080P)",
-        "url": "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8",
-        "category": "Movies",
-        "status": "active"
-    },
-    {
         "name": "B4U MUSIC (576P)",
         "url": "http://66.102.126.10:8000/play/a01e/index.m3u8",
         "category": "Movies",
@@ -837,6 +831,18 @@
         "name": "ZEE PUNJAB HARYANA HIMACHAL (720P)",
         "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeepunjabharyanahima/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/65eed269-2f3a-4dd0-ac89-d18959af28e3/main.m3u8",
         "category": "Pakistani Drama",
+        "status": "active"
+    },
+    {
+        "name": "ZEE CINEMA HD (1080P)",
+        "url": "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8",
+        "category": "Movies",
+        "status": "active"
+    },
+    {
+        "name": "BHOJPURI CINEMA (1080P)",
+        "url": "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8",
+        "category": "Movies",
         "status": "active"
     },
     {
