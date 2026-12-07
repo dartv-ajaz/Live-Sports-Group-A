@@ -756,12 +756,6 @@
         "status": "active"
     },
     {
-        "name": "SONY SPORTS TEN 3 HINDI (1080P)",
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
-        "category": "Sports",
-        "status": "active"
-    },
-    {
         "name": "STAR MAA MOVIES HD (720P)",
         "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8",
         "category": "Movies",
