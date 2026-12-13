@@ -78,12 +78,6 @@
         "status": "active"
     },
     {
-        "name": "B4U BHOJPURI PLUS (1080P)",
-        "url": "https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8",
-        "category": "Movies",
-        "status": "active"
-    },
-    {
         "name": "B4U BHOJPURI PLUS (576P) [GEO-BLOCKED]",
         "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
         "category": "Movies",
@@ -115,12 +109,6 @@
     },
     {
         "name": "B4U MOVIES (576P)",
-        "url": "http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass",
-        "category": "Movies",
-        "status": "active"
-    },
-    {
-        "name": "B4U MOVIES (576P)",
         "url": "https://cdn.pishow.tv/ott/live/419/master.m3u8",
         "category": "Movies",
         "status": "active"
@@ -134,12 +122,6 @@
     {
         "name": "B4U MOVIES (576P)",
         "url": "https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8",
-        "category": "Movies",
-        "status": "active"
-    },
-    {
-        "name": "B4U MUSIC (576P)",
-        "url": "http://66.102.126.10:8000/play/a01e/index.m3u8",
         "category": "Movies",
         "status": "active"
     },
@@ -237,12 +219,6 @@
         "name": "BOLLYGOLD (1080P)",
         "url": "https://jmp2.uk/stvp-IN4000600Q",
         "category": "Movies",
-        "status": "active"
-    },
-    {
-        "name": "CALVARY TV (1080P)",
-        "url": "https://5dd3981940faa.streamlock.net/calvarytv/calvarytv/playlist.m3u8",
-        "category": "Pakistani Drama",
         "status": "active"
     },
     {
@@ -524,12 +500,6 @@
     {
         "name": "GREEN GOLD TV (1080P)",
         "url": "https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8",
-        "category": "Movies",
-        "status": "active"
-    },
-    {
-        "name": "JALSHA MOVIES (1080P)",
-        "url": "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8",
         "category": "Movies",
         "status": "active"
     },
