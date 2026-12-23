@@ -1,25 +1,25 @@
 {
-    "updated_at": "2026-12-23 04:57:14 AM",
+    "updated_at": "2026-12-23 09:02:54 AM",
     "channels": [
         {
             "id": "vip-1",
-            "name": "Star Sports Khel (1080p)",
-            "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png",
-            "url": "http://103.175.73.12:8080/live/151/151_0.m3u8",
-            "group": "VIP Cricket"
-        },
-        {
-            "id": "vip-2",
             "name": "PTV Sports (1080p)",
             "logo": "https://i.imgur.com/CPm6GHA.png",
             "url": "http://103.250.28.74:8000/play/a019/index.m3u8",
             "group": "VIP Cricket"
         },
         {
+            "id": "vip-2",
+            "name": "Star Sports Khel (1080p)",
+            "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png",
+            "url": "http://103.175.73.12:8080/live/151/151_0.m3u8",
+            "group": "VIP Cricket"
+        },
+        {
             "id": "vip-3",
-            "name": "Willow Sports (1080p)",
-            "logo": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
-            "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8",
+            "name": "Ten Sports Pakistan",
+            "logo": "https://i.imgur.com/7qS6TcE.png",
+            "url": "http://121.91.61.106:8000/play/a04h/index.m3u8",
             "group": "VIP Cricket"
         },
         {
@@ -31,9 +31,9 @@
         },
         {
             "id": "vip-5",
-            "name": "Ten Sports Pakistan",
-            "logo": "https://i.imgur.com/7qS6TcE.png",
-            "url": "http://121.91.61.106:8000/play/a04h/index.m3u8",
+            "name": "Willow Sports (1080p)",
+            "logo": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
+            "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8",
             "group": "VIP Cricket"
         }
     ]

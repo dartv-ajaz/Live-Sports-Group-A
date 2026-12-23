@@ -49,12 +49,6 @@
     },
     {
         "name": "B4U BHOJPURI (1080P)",
-        "url": "https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8",
-        "category": "Movies",
-        "status": "active"
-    },
-    {
-        "name": "B4U BHOJPURI (1080P)",
         "url": "https://p-tr1.planetcast.in/B4U_Bhojpuri/master.m3u8",
         "category": "Movies",
         "status": "active"
