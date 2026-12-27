@@ -786,18 +786,6 @@
         "status": "active"
     },
     {
-        "name": "A-PLUS TV (576P)",
-        "url": "http://115.42.65.142:9981/stream/channelid/113328724",
-        "category": "Pakistani Drama",
-        "status": "active"
-    },
-    {
-        "name": "A-PLUS TV",
-        "url": "http://103.86.135.164:9981/stream/channelid/1522598263?profile=pass&ticket=8F210F02E7EF3471D45EFD9B293E0E07CE3532BF",
-        "category": "Pakistani Drama",
-        "status": "active"
-    },
-    {
         "name": "A-PLUS TV",
         "url": "https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8",
         "category": "Pakistani Drama",
@@ -840,12 +828,6 @@
         "status": "active"
     },
     {
-        "name": "LTN FAMILY (576P)",
-        "url": "http://103.250.28.74:8000/play/a02j/index.m3u8",
-        "category": "Pakistani Drama",
-        "status": "active"
-    },
-    {
         "name": "M SPORTS (1080P)",
         "url": "https://cdn.rabta.stream/M-Sports/index.m3u8",
         "category": "Sports",
@@ -879,12 +861,6 @@
         "name": "PTV HOME",
         "url": "http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62",
         "category": "Pakistani Drama",
-        "status": "active"
-    },
-    {
-        "name": "PTV SPORTS (1080P)",
-        "url": "http://103.250.28.74:8000/play/a019/index.m3u8",
-        "category": "Sports",
         "status": "active"
     },
     {
