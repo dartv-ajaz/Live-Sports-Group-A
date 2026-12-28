@@ -780,12 +780,6 @@
         "status": "active"
     },
     {
-        "name": "ZEE TV (576P)",
-        "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_tv/index.m3u8",
-        "category": "Indian Drama",
-        "status": "active"
-    },
-    {
         "name": "A-PLUS TV",
         "url": "https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8",
         "category": "Pakistani Drama",
