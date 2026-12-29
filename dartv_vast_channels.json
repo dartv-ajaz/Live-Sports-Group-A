@@ -868,5 +868,41 @@
         "url": "http://121.91.61.106:8000/play/a04h/index.m3u8",
         "category": "Sports",
         "status": "active"
+    },
+    {
+        "name": "ARY NEWS (480P)",
+        "url": "https://live.msnetworks.net/ary-news/master.m3u8",
+        "category": "Pakistani Drama",
+        "status": "active"
+    },
+    {
+        "name": "EXPRESS ENTERTAINMENT (720P)",
+        "url": "https://live.msnetworks.net/express-ent/master.m3u8",
+        "category": "Pakistani Drama",
+        "status": "active"
+    },
+    {
+        "name": "PTV HOME (720P)",
+        "url": "https://live.msnetworks.net/ptv-home/master.m3u8",
+        "category": "Pakistani Drama",
+        "status": "active"
+    },
+    {
+        "name": "A SPORTS (720P)",
+        "url": "https://live.msnetworks.net/a-sports/master.m3u8",
+        "category": "Sports",
+        "status": "active"
+    },
+    {
+        "name": "PTV SPORTS (720P)",
+        "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+        "category": "Sports",
+        "status": "active"
+    },
+    {
+        "name": "TEN SPORTS PAKISTAN (720P)",
+        "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+        "category": "Sports",
+        "status": "active"
     }
 ]
